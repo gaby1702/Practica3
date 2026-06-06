@@ -1,0 +1,7 @@
+CREATE TABLE equipos(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+tipo_equipo TEXT NOT NULL,
+marca TEXT NOT NULL,
+numero_serie TEXT NOT NULL,
+estado_operativo TEXT NOT NULL
+);
